@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+
+  --color-background: #f7f6f9;
+
+  /*font*/
+
+  --font-display: "Outfit", sans-serif;
+}
