@@ -1,69 +1,64 @@
-# React + TypeScript + Vite
+# 🛒 Tienda Prácticas React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+¡Bienvenido/a a mi proyecto de tienda online!  
+He creado esta app como práctica de frontend con una combinación moderna de tecnologías y un toque personal 💻🎨.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tecnologías utilizadas
 
-## Expanding the ESLint configuration
+- ⚛️ **React** – Construcción de componentes dinámicos y reutilizables.
+- 💅 **TailwindCSS** – Estilos rápidos y responsivos con clases utilitarias.
+- 🧠 **Zustand** – Manejo global del estado con una API minimalista y elegante.
+- 🎨 **React Icons** – Íconos listos para usar, sin complicaciones.
+- 🌐 **API REST** – Consulta de productos desde una API externa para simular datos reales.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 📦 Instalación y ejecución
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+```bash
+# Clonar el repo
+git clone https://github.com/Tsuna21182/tienda-practicas-react.git
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+# Instalar dependencias
+npm install
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+# Correr la app en modo desarrollo
+npm run dev
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+🧭 Funcionalidades principales:
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+  ✅ Visualización de productos desde una API.
+
+  🛒 Agregar productos al carrito.
+
+  🧹 Limpiar el carrito al finalizar la compra.
+
+  🧾 Modal de confirmación con feedback visual (¡gracias SweetAlert!).
+
+  💡 Manejo global del carrito con Zustand.
+
+  📱 Diseño responsive gracias a TailwindCSS.
+
+
+📦 tienda-practicas-react
+├── src/
+│   ├── components/       # Componentes reutilizables (Modal, Card, etc.)
+│   ├── store/            # Estado global con Zustand
+│   ├── helpers/          # Funciones auxiliares (formato de moneda, etc.)
+│   └── App.tsx           # Componente raíz
+├── public/
+├── index.html
+├── vite.config.ts
+├── tsconfig.json
+└── README.md
+
+
+📸 Preview
+[¡Próximamente gif o captura de la app! 📷]
+
+
+✨ Autor
+Hecho con 💙 por Tsuna
 ```
